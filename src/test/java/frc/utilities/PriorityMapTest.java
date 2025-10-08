@@ -17,6 +17,7 @@ class PriorityMapTest {
 
     @Test
     void basicFunctions() {
+        assertEquals(1, 2);
         assertNull(map.put("hello", 2, "world"));
         assertNull(map.put("my friend", 0, "is nice"));
 
