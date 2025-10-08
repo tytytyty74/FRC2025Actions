@@ -60,6 +60,7 @@ public class SetTargetTagTest {
         vision.reset(Arrays.asList(7, 7, 7, 7, 7, 7, 7));
         setTarget(true, Position.STAGE2).initialize();
         System.out.println(vision.desiredPose);
+        assertEquals(1, 2)
 
     }
 
