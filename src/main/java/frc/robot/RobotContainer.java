@@ -146,7 +146,7 @@ public class RobotContainer {
                 isBeta.get() ? ElevatorConstants.BETA_STALL_POWER : ElevatorConstants.ALPHA_STALL_POWER);
     }
 
-    public Command ElevatorUpCommand() {
+    public Command ElevatorUpComand() {
         return new ElevatorManualControl(elevator, ElevatorConstants.MANUAL_CONTROL_SPEED_UP);
     }
 
